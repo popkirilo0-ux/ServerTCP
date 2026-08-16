@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ServerTCP", "ServerTCP.csproj", "{1A4B1D65-B53F-48DF-AC7C-D718FDCFFD08}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ClientTCP", "..\ClientTCP\ClientTCP.csproj", "{998D6FD6-1BF8-4E0E-AA2A-A219B0F2220C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1A4B1D65-B53F-48DF-AC7C-D718FDCFFD08}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A4B1D65-B53F-48DF-AC7C-D718FDCFFD08}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A4B1D65-B53F-48DF-AC7C-D718FDCFFD08}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A4B1D65-B53F-48DF-AC7C-D718FDCFFD08}.Release|Any CPU.Build.0 = Release|Any CPU
+		{998D6FD6-1BF8-4E0E-AA2A-A219B0F2220C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{998D6FD6-1BF8-4E0E-AA2A-A219B0F2220C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{998D6FD6-1BF8-4E0E-AA2A-A219B0F2220C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{998D6FD6-1BF8-4E0E-AA2A-A219B0F2220C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F7017CF2-E29C-4EE1-A4E1-4DEFC777D0C3}
+	EndGlobalSection
+EndGlobal
